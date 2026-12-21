@@ -15,6 +15,11 @@ h2 { font-size: 1.3rem; margin: 40px 0 8px; }
 .game img { width: 92px; height: auto; border-radius: 8px; flex: none; align-self: flex-start; }
 .game h3 { margin: 0 0 4px; color: var(--accent); }
 .game p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+.game h3 a { color: inherit; text-decoration: none; }
+.game .get { margin-top: 12px; }
+.play { display: inline-block; background: var(--accent); color: #fff; font-weight: 600; padding: 8px 16px; border-radius: 10px; text-decoration: none; }
+.play:hover { background: #b4541a; }
+.game .play { font-size: 0.9rem; padding: 6px 12px; }
 .shots { display: flex; gap: 16px; flex-wrap: wrap; margin: 24px 0; }
 .shots img { width: 216px; max-width: 46%; border-radius: 12px; border: 1px solid var(--line); }
 .facts { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 6px 20px; }

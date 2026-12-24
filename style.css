@@ -26,3 +26,6 @@ h2 { font-size: 1.3rem; margin: 40px 0 8px; }
 .facts p { margin: 12px 0; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 footer div { max-width: 760px; margin: 0 auto; padding: 20px; }
+header.site nav.langs { flex-basis: 100%; font-size: 0.9rem; }
+header.site nav.langs a, header.site nav.langs span { margin-right: 14px; display: inline-block; }
+header.site nav.langs span { font-weight: 600; }

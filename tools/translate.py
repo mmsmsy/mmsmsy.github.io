@@ -13,9 +13,9 @@ SITE = "https://mysiak.dev/"
 PAGES = ["index.html"] + [f"{g}/{p}" for g in ("gridlock-courier", "geek-out-of-luck") for p in ("index.html", "privacy.html")]
 LANGS = {"en": "English", "es": "Español", "fr": "Français", "it": "Italiano", "pl": "Polski", "ru": "Русский"}
 # These images have text on them: each language has its own in img/<lang>/.
-OWN_IMAGES = ("dd-menu2.webp", "ool-menu3.webp", "ool-2.webp")
+OWN_IMAGES = ("dd-menu3.webp", "dd-run2.webp", "ool-menu3.webp", "ool-2.webp")
 # Text that is the same in every language.
-SAME = {"Gridlock Courier", "Geek Out of Luck", "Mateusz Mysiak", "games@mysiak.dev", "Apache License 2.0", "."}
+SAME = {"Gridlock Courier", "Geek Out of Luck", "Mateusz Mysiak", "games@mysiak.dev", "Apache License 2.0", "FAQ", "."}
 
 # The content of a block: English, Spanish, French, Italian, Polish, Russian.
 T = [
@@ -56,6 +56,72 @@ T = [
  ("How to play", "Cómo se juega", "Comment jouer", "Come si gioca", "Jak grać", "Как играть"),
  ("Facts", "Datos", "En bref", "In breve", "Fakty", "Факты"),
  # Gridlock Courier.
+ ("Jump barriers, cows, trenches and tumbleweeds. Roll under signs and water mains. Go around rocks. Jump over parked cars or onto their roofs, and double-jump onto trucks.",
+  "Salta barreras, vacas, zanjas y matojos rodantes. Rueda bajo las señales y las tuberías. Rodea las rocas. Salta sobre los coches aparcados o a sus techos, y sube a los camiones con un doble salto.",
+  "Saute par-dessus les barrières, les vaches, les tranchées et les virevoltants. Roule sous les panneaux et les conduites d'eau. Contourne les rochers. Saute par-dessus les voitures garées ou sur leur toit, et monte sur les camions d'un double saut.",
+  "Salta barriere, mucche, trincee e cespugli rotolanti. Rotola sotto i cartelli e le tubature. Aggira le rocce. Salta le auto parcheggiate o sui loro tetti, e sali sui camion con un doppio salto.",
+  "Przeskakuj barierki, krowy, wykopy i toczące się krzaki. Przetaczaj się pod znakami i rurami. Omijaj skały. Przeskakuj zaparkowane auta albo wskakuj na ich dachy, a na ciężarówki wchodź podwójnym skokiem.",
+  "Перепрыгивай барьеры, коров, траншеи и перекати-поле. Делай кувырок под знаками и трубами. Обегай камни. Прыгай через припаркованные машины или на их крыши, а на фуры забирайся двойным прыжком."),
+ ("Why is my best score reset after 30 days?",
+  "¿Por qué se borra mi récord a los 30 días?",
+  "Pourquoi mon record est-il effacé au bout de 30 jours ?",
+  "Perché il mio record si azzera dopo 30 giorni?",
+  "Dlaczego mój rekord kasuje się po 30 dniach?",
+  "Почему мой рекорд сбрасывается через 30 дней?"),
+ ("To give you a reason to come back and find out if you still have it. A record says what you can do now. It is not a trophy from a year ago that you could not repeat today. Every new record starts a new 30 days.",
+  "Para que tengas un motivo para volver y comprobar si sigues en forma. Un récord dice lo que puedes hacer ahora. No es un trofeo de hace un año que hoy no podrías repetir. Cada récord nuevo empieza otros 30 días.",
+  "Pour te donner une raison de revenir et de voir si tu as toujours la main. Un record dit ce que tu sais faire maintenant. Ce n'est pas un trophée d'il y a un an que tu ne pourrais plus refaire aujourd'hui. Chaque nouveau record relance 30 jours.",
+  "Per darti un motivo per tornare e vedere se ci sai ancora fare. Un record dice cosa sai fare adesso. Non è un trofeo di un anno fa che oggi non sapresti ripetere. Ogni nuovo record fa ripartire i 30 giorni.",
+  "Żeby był powód wrócić i sprawdzić, czy nadal jesteś w formie. Rekord mówi, co potrafisz teraz. To nie trofeum sprzed roku, którego dziś nie da się powtórzyć. Każdy nowy rekord zaczyna kolejne 30 dni.",
+  "Чтобы был повод вернуться и проверить, не потерял ли ты форму. Рекорд показывает, что ты можешь сейчас. Это не трофей годичной давности, который сегодня не повторить. Каждый новый рекорд начинает новые 30 дней."),
+ ("Do I lose my rank and my moves too?",
+  "¿Pierdo también mi rango y mis movimientos?",
+  "Est-ce que je perds aussi mon rang et mes mouvements ?",
+  "Perdo anche il grado e le mosse?",
+  "Czy tracę też rangę i ruchy?",
+  "Ранг и приёмы тоже пропадут?"),
+ ("No. Only the best score is reset. Your meters, your rank and the moves you learned stay.",
+  "No. Solo se borra el récord. Tus metros, tu rango y los movimientos aprendidos se quedan.",
+  "Non. Seul le record est effacé. Tes mètres, ton rang et les mouvements appris restent.",
+  "No. Si azzera solo il record. I tuoi metri, il tuo grado e le mosse imparate restano.",
+  "Nie. Kasuje się tylko rekord. Metry, ranga i poznane ruchy zostają.",
+  "Нет. Сбрасывается только рекорд. Твои метры, ранг и выученные приёмы остаются."),
+ ("How do I get onto a truck?",
+  "¿Cómo subo a un camión?",
+  "Comment monter sur un camion ?",
+  "Come salgo su un camion?",
+  "Jak wejść na ciężarówkę?",
+  "Как забраться на фуру?"),
+ ("Double-jump, with the second jump near the top of the first, or jump from the roof of a parked car. Then run along the trailers.",
+  "Con un doble salto, con el segundo cerca del punto más alto del primero, o saltando desde el techo de un coche aparcado. Luego corre por encima de los remolques.",
+  "Fais un double saut, le second près du sommet du premier, ou saute depuis le toit d'une voiture garée. Cours ensuite sur les remorques.",
+  "Con un doppio salto, il secondo vicino al punto più alto del primo, oppure saltando dal tetto di un'auto parcheggiata. Poi corri sui rimorchi.",
+  "Podwójnym skokiem, z drugim skokiem blisko szczytu pierwszego, albo skokiem z dachu zaparkowanego auta. Potem biegnij po naczepach.",
+  "Двойным прыжком, где второй прыжок делается у верхней точки первого, или с крыши припаркованной машины. Дальше беги по прицепам."),
+ ("Why did that cow stop my jump?",
+  "¿Por qué esa vaca ha parado mi salto?",
+  "Pourquoi cette vache a-t-elle arrêté mon saut ?",
+  "Perché quella mucca ha fermato il mio salto?",
+  "Dlaczego ta krowa zatrzymała mój skok?",
+  "Почему эта корова остановила мой прыжок?"),
+ ("Flies bothered her, and she threw her head up. One jump clears a calm cow. A cow with flies takes a double jump, or a slide under her belly once you have learned it.",
+  "Le molestaban las moscas y levantó la cabeza. Un salto basta para una vaca tranquila. Una vaca con moscas exige un doble salto, o deslizarte bajo su barriga cuando lo hayas aprendido.",
+  "Des mouches l'embêtaient et elle a levé la tête. Un saut suffit pour une vache calme. Une vache entourée de mouches demande un double saut, ou une glissade sous son ventre quand tu l'as apprise.",
+  "Le mosche la infastidivano e ha alzato la testa. Un salto basta per una mucca tranquilla. Una mucca con le mosche richiede un doppio salto, o una scivolata sotto la pancia quando l'hai imparata.",
+  "Dokuczały jej muchy i podrzuciła łeb. Spokojną krowę przeskoczysz jednym skokiem. Krowa z muchami wymaga podwójnego skoku albo ślizgu pod brzuchem, gdy już go znasz.",
+  "Её донимали мухи, и она вскинула голову. Спокойную корову берёт один прыжок. Корове с мухами нужен двойной прыжок или подкат под брюхом, когда ты его выучишь."),
+ ("How do the flashlights work?",
+  "¿Cómo funcionan las linternas?",
+  "Comment marchent les lampes torches ?",
+  "Come funzionano le torce?",
+  "Jak działają latarki?",
+  "Как работают фонарики?"),
+ ("Run over a flashlight to pick it up. Its battery is random, and a full one lasts three quarters of a night. Tap the flashlight on the right of the screen to switch it on or off. You can carry five until the end of the run, so save them for the dark.",
+  "Pasa por encima de una linterna para recogerla. Su batería es aleatoria, y una llena dura tres cuartos de la noche. Toca la linterna a la derecha de la pantalla para encenderla o apagarla. Puedes llevar cinco hasta el final de la carrera, así que guárdalas para la oscuridad.",
+  "Passe sur une lampe pour la ramasser. Sa batterie est aléatoire, et une batterie pleine dure les trois quarts d'une nuit. Touche la lampe à droite de l'écran pour l'allumer ou l'éteindre. Tu peux en porter cinq jusqu'à la fin de la course, alors garde-les pour la nuit.",
+  "Passa sopra una torcia per raccoglierla. La sua batteria è casuale, e una piena dura tre quarti di notte. Tocca la torcia a destra dello schermo per accenderla o spegnerla. Puoi portarne cinque fino alla fine della corsa, quindi conservale per il buio.",
+  "Przebiegnij po latarce, żeby ją podnieść. Bateria jest losowa, a pełna starcza na trzy czwarte nocy. Dotknij latarki po prawej stronie ekranu, żeby ją włączyć lub wyłączyć. Możesz nieść pięć do końca biegu, więc oszczędzaj je na ciemność.",
+  "Пробеги по фонарику, чтобы подобрать его. Заряд случайный, а полного хватает на три четверти ночи. Нажми на фонарик справа на экране, чтобы включить или выключить его. До конца забега можно нести пять, так что береги их для темноты."),
  ("Gridlock Courier: a three-lane runner on a desert highway for Android. No ads, no purchases, no data collection.",
   "Gridlock Courier: un juego de correr por tres carriles en una autopista del desierto, para Android. Sin anuncios, sin compras, sin recopilación de datos.",
   "Gridlock Courier : un jeu de course à pied sur trois voies d'une autoroute du désert, pour Android. Sans publicité, sans achats, sans collecte de données.",
@@ -74,12 +140,6 @@ T = [
   "Tocca o scorri verso l'alto per saltare. Scorri verso il basso per rotolare. Scorri a sinistra o a destra per cambiare corsia.",
   "Dotknij ekranu lub przesuń palcem w górę, by skoczyć. Przesuń w dół, by się przetoczyć. Przesuń w lewo lub w prawo, by zmienić pas.",
   "Нажми на экран или проведи вверх, чтобы прыгнуть. Проведи вниз, чтобы сделать кувырок. Проведи влево или вправо, чтобы сменить полосу."),
- ("Jump barriers, cows, trenches and tumbleweeds. Roll under signs and water mains. Go around rocks and parked trucks. Jump over parked cars or onto their roofs.",
-  "Salta barreras, vacas, zanjas y matojos rodantes. Rueda bajo las señales y las tuberías. Rodea las rocas y los camiones parados. Salta por encima de los coches aparcados o súbete a sus techos.",
-  "Saute par-dessus les barrières, les vaches, les tranchées et les virevoltants. Roule sous les panneaux et les tuyaux. Contourne les rochers et les camions à l'arrêt. Saute par-dessus les voitures garées ou sur leur toit.",
-  "Salta barriere, mucche, fossi e cespugli rotolanti. Rotola sotto i cartelli e i tubi. Aggira le rocce e i camion fermi. Salta oltre le auto parcheggiate o sul loro tetto.",
-  "Skacz przez barierki, krowy, rowy i toczące się krzaki. Przetaczaj się pod znakami i rurami. Omijaj skały i stojące ciężarówki. Przeskakuj zaparkowane auta albo wskakuj na ich dachy.",
-  "Прыгай через барьеры, коров, траншеи и перекати-поле. Делай кувырок под знаками и трубами. Обегай камни и стоящие фуры. Перепрыгивай припаркованные машины или запрыгивай им на крышу."),
  ("A side bump sends you back to your lane and dents the parcel for good. The third bump breaks it and ends the run.",
   "Un golpe lateral te devuelve a tu carril y abolla el paquete para siempre. El tercero lo rompe y acaba la partida.",
   "Un choc de côté te renvoie dans ta voie et cabosse le colis pour de bon. Le troisième le casse et met fin à la partie.",
@@ -159,6 +219,12 @@ T = [
   "In vigore dal 24 dicembre 2026 (ora cita anche la lingua scelta che viene salvata; non è cambiato altro)",
   "Obowiązuje od 24 grudnia 2026 r. (teraz wymienia też zapisany wybór języka; nic innego się nie zmieniło)",
   "Действует с 24 декабря 2026 г. (теперь упомянут и сохранённый выбор языка; больше ничего не изменилось)"),
+ ("Effective 25 December 2026 (now also names the date of the best score; nothing else changed)",
+  "En vigor desde el 25 de diciembre de 2026 (ahora también menciona la fecha de la mejor puntuación; no ha cambiado nada más)",
+  "En vigueur depuis le 25 décembre 2026 (mentionne désormais aussi la date du meilleur score ; rien d'autre n'a changé)",
+  "In vigore dal 25 dicembre 2026 (ora cita anche la data del punteggio migliore; non è cambiato altro)",
+  "Obowiązuje od 25 grudnia 2026 r. (teraz wymienia też datę najlepszego wyniku; nic innego się nie zmieniło)",
+  "Действует с 25 декабря 2026 г. (теперь упомянута и дата лучшего счёта; больше ничего не изменилось)"),
  ("Data we collect", "Datos que recopilamos", "Données que nous collectons", "Dati che raccogliamo", "Jakie dane zbieramy", "Какие данные мы собираем"),
  ("None. @ does not collect, store on any server, share or sell personal data or any other data about you or your device.",
   "Ninguno. @ no recopila, no guarda en ningún servidor, no comparte ni vende datos personales ni ningún otro dato sobre ti o tu dispositivo.",
@@ -191,12 +257,12 @@ KEPT = [" This data never leaves the device. Android backup is off for the app, 
   " Эти данные никогда не покидают устройство. Резервное копирование Android для приложения отключено, поэтому данные не копируются в облако. При удалении приложения Android удаляет и эти данные."]
 def saves(*rows):
     T.append(tuple(r + k for r, k in zip(rows, KEPT)))
-saves("The app saves your best score, the total distance you ran and the language you pick in its private storage on your device, only to use them in the game.",
-  "La aplicación guarda tu mejor puntuación, la distancia total recorrida y el idioma que eliges en su almacenamiento privado en tu dispositivo, solo para usarlos en el juego.",
-  "L'application enregistre ton meilleur score, la distance totale parcourue et la langue que tu choisis dans son stockage privé sur ton appareil, uniquement pour s'en servir dans le jeu.",
-  "L'app salva il tuo punteggio migliore, la distanza totale percorsa e la lingua che scegli nella sua memoria privata sul tuo dispositivo, solo per usarli nel gioco.",
-  "Aplikacja zapisuje twój najlepszy wynik, łączny przebiegnięty dystans i wybrany język w swojej prywatnej pamięci na twoim urządzeniu, wyłącznie na potrzeby gry.",
-  "Приложение сохраняет твой лучший счёт, общую пройденную дистанцию и выбранный язык в своём закрытом хранилище на твоём устройстве, только для использования в игре.")
+saves("The app saves your best score and its date, the total distance you ran and the language you pick in its private storage on your device, only to use them in the game.",
+  "La aplicación guarda tu mejor puntuación y su fecha, la distancia total recorrida y el idioma que eliges en su almacenamiento privado en tu dispositivo, solo para usarlos en el juego.",
+  "L'application enregistre ton meilleur score et sa date, la distance totale parcourue et la langue que tu choisis dans son stockage privé sur ton appareil, uniquement pour s'en servir dans le jeu.",
+  "L'app salva il tuo punteggio migliore e la sua data, la distanza totale percorsa e la lingua che scegli nella sua memoria privata sul tuo dispositivo, solo per usarli nel gioco.",
+  "Aplikacja zapisuje twój najlepszy wynik i jego datę, łączny przebiegnięty dystans i wybrany język w swojej prywatnej pamięci na twoim urządzeniu, wyłącznie na potrzeby gry.",
+  "Приложение сохраняет твой лучший счёт и его дату, общую пройденную дистанцию и выбранный язык в своём закрытом хранилище на твоём устройстве, только для использования в игре.")
 saves("The app saves your best result, your progress and the language you pick in its private storage on your device, only to use them in the game.",
   "La aplicación guarda tu mejor resultado, tu progreso y el idioma que eliges en su almacenamiento privado en tu dispositivo, solo para usarlos en el juego.",
   "L'application enregistre ton meilleur résultat, ta progression et la langue que tu choisis dans son stockage privé sur ton appareil, uniquement pour s'en servir dans le jeu.",
@@ -215,12 +281,17 @@ T.append(tuple(f"{a}: {ADDR}{l}<br>{n}: 7142023440 · {v}: PL7142023440 · REGON
 T.append(tuple(f"Mateusz Mysiak, {ADDR}{l} · NIP 7142023440 · D-U-N-S 427366416 · {mail}" for l in LAND))
 # Image descriptions.
 T += [
- ("Gridlock Courier: the courier runs past parked trucks on a jammed desert highway", "Gridlock Courier: el mensajero corre junto a camiones parados en una autopista atascada del desierto", "Gridlock Courier : le coursier passe en courant devant des camions à l'arrêt sur une autoroute du désert bloquée", "Gridlock Courier: il corriere corre accanto ai camion fermi su un'autostrada bloccata nel deserto", "Gridlock Courier: kurier biegnie obok stojących ciężarówek na zakorkowanej pustynnej autostradzie", "Gridlock Courier: курьер бежит мимо стоящих фур по шоссе в пустыне"),
+ ("Gridlock Courier: the courier runs along the roofs of parked trucks on a jammed desert highway",
+  "Gridlock Courier: el mensajero corre por los techos de los camiones parados en una autopista atascada del desierto",
+  "Gridlock Courier : le coursier court sur le toit des camions à l'arrêt sur une autoroute du désert bloquée",
+  "Gridlock Courier: il corriere corre sui tetti dei camion fermi su un'autostrada bloccata nel deserto",
+  "Gridlock Courier: kurier biegnie po dachach ciężarówek na zakorkowanej pustynnej autostradzie",
+  "Gridlock Courier: курьер бежит по крышам фур на шоссе в пустыне, стоящем в пробке"),
  ("Geek Out of Luck title screen on an empty desert road", "Pantalla de inicio de Geek Out of Luck en una carretera desierta", "Écran d'accueil de Geek Out of Luck sur une route déserte", "Schermata iniziale di Geek Out of Luck su una strada deserta", "Ekran startowy Geek Out of Luck na pustej pustynnej drodze", "Начальный экран Geek Out of Luck на пустой дороге в пустыне"),
  ("Geek Out of Luck title screen on the desert road", "Pantalla de inicio de Geek Out of Luck en la carretera del desierto", "Écran d'accueil de Geek Out of Luck sur la route du désert", "Schermata iniziale di Geek Out of Luck sulla strada nel deserto", "Ekran startowy Geek Out of Luck na pustynnej drodze", "Начальный экран Geek Out of Luck на дороге в пустыне"),
  ("The geek stands next to his flat electric car", "El geek junto a su coche eléctrico sin batería", "Le geek à côté de sa voiture électrique à plat", "Il geek accanto alla sua auto elettrica scarica", "Geek stoi obok swojego rozładowanego elektrycznego auta", "Гик стоит рядом со своим разряженным электромобилем"),
- ("Gridlock Courier start screen with the controls", "Pantalla de inicio de Gridlock Courier con los controles", "Écran d'accueil de Gridlock Courier avec les commandes", "Schermata iniziale di Gridlock Courier con i comandi", "Ekran startowy Gridlock Courier ze sterowaniem", "Начальный экран Gridlock Courier с управлением"),
- ("The courier runs past parked trucks, a barrier and a detour sign", "El mensajero corre junto a camiones parados, una barrera y una señal de desvío", "Le coursier passe devant des camions à l'arrêt, une barrière et un panneau de déviation", "Il corriere corre accanto a camion fermi, una barriera e un cartello di deviazione", "Kurier biegnie obok stojących ciężarówek, barierki i znaku objazdu", "Курьер бежит мимо стоящих фур, барьера и знака объезда"),
+ ("Gridlock Courier start screen with the rank and the moves", "Pantalla de inicio de Gridlock Courier con el rango y los movimientos", "Écran d'accueil de Gridlock Courier avec le rang et les mouvements", "Schermata iniziale di Gridlock Courier con il grado e le mosse", "Ekran startowy Gridlock Courier z rangą i ruchami", "Начальный экран Gridlock Courier с рангом и приёмами"),
+ ("The courier runs along the roofs of parked trucks", "El mensajero corre por los techos de los camiones parados", "Le coursier court sur le toit des camions à l'arrêt", "Il corriere corre sui tetti dei camion fermi", "Kurier biegnie po dachach stojących ciężarówek", "Курьер бежит по крышам стоящих фур"),
 ]
 TABLE = {}
 for row in T:
@@ -267,7 +338,7 @@ for page in PAGES:
         s = re.sub(r'(name="description" content=")(.*?)"', lambda m: m[1] + t(m[2]) + '"', s)
         s = re.sub(r'alt="(.*?)"', lambda m: f'alt="{t(m[1])}"', s)
         s = re.sub(r'(<a class="(?:home|play)"[^>]*>)(.*?)</a>', lambda m: m[1] + t(m[2]) + "</a>", s)
-        s = re.sub(r"(<(h1|h2|li)>)(.*?)</\2>", lambda m: m[1] + t(m[3]) + f"</{m[2]}>", s)
+        s = re.sub(r"(<(h1|h2|h3|li)(?: id=\"[a-z]+\")?>)(?!<a )(.*?)</\2>", lambda m: m[1] + t(m[3]) + f"</{m[2]}>", s)
         s = re.sub(r"(<p[^>]*>)(?!<a class=\"play\")(.*?)</p>", lambda m: m[1] + t(m[2]) + "</p>", s)
         s = re.sub(r"(<footer><div>)(.*?)</div>", lambda m: m[1] + t(m[2]) + "</div>", s)
         s = re.sub(r"(details\?id=[a-z.]+)", rf"\1&amp;hl={lang}", s)
